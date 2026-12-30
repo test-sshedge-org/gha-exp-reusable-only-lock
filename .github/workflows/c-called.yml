@@ -1,0 +1,10 @@
+name: C called
+on:
+  workflow_call:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "called workflow ran"

@@ -1,0 +1,8 @@
+name: A run-only
+on: workflow_dispatch
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "run-only workflow ran"

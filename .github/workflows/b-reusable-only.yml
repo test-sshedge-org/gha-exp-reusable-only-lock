@@ -1,0 +1,6 @@
+name: B reusable-only
+on: workflow_dispatch
+permissions: {}
+jobs:
+  call:
+    uses: ./.github/workflows/c-called.yml
